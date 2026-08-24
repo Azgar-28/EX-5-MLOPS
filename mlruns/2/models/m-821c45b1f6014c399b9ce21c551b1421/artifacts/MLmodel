@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/azgar/PycharmProjects/PythonProject/mlruns/2/models/m-821c45b1f6014c399b9ce21c551b1421/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.14
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-821c45b1f6014c399b9ce21c551b1421
+model_size_bytes: 3657306
+model_uuid: m-821c45b1f6014c399b9ce21c551b1421
+prompts: null
+run_id: c4882e6f709b463fae75dfa35c6dce5d
+utc_time_created: '2026-07-28 11:01:15.881029'
